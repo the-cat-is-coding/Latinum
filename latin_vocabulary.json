@@ -1,0 +1,1566 @@
+{
+  "language": "la-de",
+  "source": "Lernwörter Prima kompakt",
+  "entries": [
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 1,
+      "col_1": "domina",
+      "col_2": "f.",
+      "col_3": "die Herrin"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 2,
+      "col_1": "serva",
+      "col_2": "f.",
+      "col_3": "die Sklavin"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 3,
+      "col_1": "victoria",
+      "col_2": "f.",
+      "col_3": "der Sieg"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 4,
+      "col_1": "dominus",
+      "col_2": "m.",
+      "col_3": "der Herr"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 5,
+      "col_1": "servus",
+      "col_2": "m.",
+      "col_3": "der Sklave"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 6,
+      "col_1": "equus",
+      "col_2": "m.",
+      "col_3": "das Pferd"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 7,
+      "col_1": "populus",
+      "col_2": "m.",
+      "col_3": "das Volk"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 8,
+      "col_1": "frumentum",
+      "col_2": "n.",
+      "col_3": "das Getreide"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 9,
+      "col_1": "furtum",
+      "col_2": "n.",
+      "col_3": "der Diebstahl"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 10,
+      "col_1": "victor",
+      "col_2": "m.",
+      "col_3": "der Sieger"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 11,
+      "col_1": "clamor",
+      "col_2": "m.",
+      "col_3": "das Geschrei, der Lärm"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 12,
+      "col_1": "mercator",
+      "col_2": "m.",
+      "col_3": "der Kaufmann, der Händler"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 13,
+      "col_1": "cogitare",
+      "col_2": "cogitat",
+      "col_3": "denken, nachdenken, beabsichtigen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 14,
+      "col_1": "stare",
+      "col_2": "stat",
+      "col_3": "stehen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 15,
+      "col_1": "spectare",
+      "col_2": "spectat",
+      "col_3": "anschauen, betrachten, zuschauen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 16,
+      "col_1": "clamare",
+      "col_2": "clamat",
+      "col_3": "laut rufen, schreien"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 17,
+      "col_1": "rogare",
+      "col_2": "rogat",
+      "col_3": "fragen, bitten (um)"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 18,
+      "col_1": "amare",
+      "col_2": "amat",
+      "col_3": "lieben, gernhaben"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 19,
+      "col_1": "tacere",
+      "col_2": "tacet",
+      "col_3": "schweigen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 20,
+      "col_1": "videre",
+      "col_2": "videt",
+      "col_3": "sehen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 21,
+      "col_1": "gaudere",
+      "col_2": "gaudet",
+      "col_3": "sich freuen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 22,
+      "col_1": "ridere",
+      "col_2": "ridet",
+      "col_3": "lachen, auslachen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 23,
+      "col_1": "debere",
+      "col_2": "debet",
+      "col_3": "müssen, sollen, schulden"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 24,
+      "col_1": "venire",
+      "col_2": "venit",
+      "col_3": "kommen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 25,
+      "col_1": "esse",
+      "col_2": "est",
+      "col_3": "sein, sich befinden"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 26,
+      "col_1": "adesse",
+      "col_2": "adest",
+      "col_3": "da sein; helfen"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 27,
+      "col_1": "quis?",
+      "col_2": "(Fragewort)",
+      "col_3": "wer?"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 28,
+      "col_1": "cur?",
+      "col_2": "(Fragewort)",
+      "col_3": "warum?"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 29,
+      "col_1": "ubi?",
+      "col_2": "(Fragewort)",
+      "col_3": "wo?"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 30,
+      "col_1": "ibi",
+      "col_2": "(Adv.)",
+      "col_3": "dort"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 31,
+      "col_1": "hic",
+      "col_2": "(Adv.)",
+      "col_3": "hier"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 32,
+      "col_1": "non",
+      "col_2": "(Adv.)",
+      "col_3": "nicht"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 33,
+      "col_1": "nunc",
+      "col_2": "(Adv.)",
+      "col_3": "jetzt, nun"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 34,
+      "col_1": "undique",
+      "col_2": "(Adv.)",
+      "col_3": "von allen Seiten, von überall her"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 35,
+      "col_1": "semper",
+      "col_2": "(Adv.)",
+      "col_3": "immer"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 36,
+      "col_1": "et",
+      "col_2": "(Konjunktion)",
+      "col_3": "und, auch"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 37,
+      "col_1": "etiam",
+      "col_2": "(Konjunktion)",
+      "col_3": "auch, sogar"
+    },
+    {
+      "lesson": "L1",
+      "source_file": "Latin_L1.png",
+      "sort_order": 38,
+      "col_1": "sed",
+      "col_2": "(Konjunktion)",
+      "col_3": "aber, sondern"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 39,
+      "col_1": "amica",
+      "col_2": "f.",
+      "col_3": "die Freundin"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 40,
+      "col_1": "via",
+      "col_2": "f.",
+      "col_3": "der Weg, die Strasse"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 41,
+      "col_1": "taberna",
+      "col_2": "f.",
+      "col_3": "das Gasthaus, der Laden, die Werkstatt"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 42,
+      "col_1": "bestia",
+      "col_2": "f.",
+      "col_3": "das Tier"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 43,
+      "col_1": "amicus",
+      "col_2": "m.",
+      "col_3": "der Freund"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 44,
+      "col_1": "circus",
+      "col_2": "m.",
+      "col_3": "der Zirkus, die Rennbahn"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 45,
+      "col_1": "forum",
+      "col_2": "n.",
+      "col_3": "das Forum, der Marktplatz"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 46,
+      "col_1": "aedificium",
+      "col_2": "n.",
+      "col_3": "das Gebäude, das Haus"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 47,
+      "col_1": "senator",
+      "col_2": "m.",
+      "col_3": "der Senator"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 48,
+      "col_1": "praetor",
+      "col_2": "m.",
+      "col_3": "der Prätor (röm. Gerichtsbeamter)"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 49,
+      "col_1": "properare",
+      "col_2": "properat",
+      "col_3": "eilen, sich beeilen"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 50,
+      "col_1": "narrare",
+      "col_2": "narrat",
+      "col_3": "erzählen"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 51,
+      "col_1": "adiuvare",
+      "col_2": "adiuvat + Akk.",
+      "col_3": "helfen, unterstützen"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 52,
+      "col_1": "vocare",
+      "col_2": "vocat",
+      "col_3": "rufen, nennen"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 53,
+      "col_1": "exspectare",
+      "col_2": "exspectat",
+      "col_3": "warten, erwarten"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 54,
+      "col_1": "audire",
+      "col_2": "audit",
+      "col_3": "hören"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 55,
+      "col_1": "reperire",
+      "col_2": "reperit",
+      "col_3": "finden, wiederfinden"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 56,
+      "col_1": "ad + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "zu (...hin), bei, nach"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 57,
+      "col_1": "per + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "durch (...hindurch)"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 58,
+      "col_1": "in + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "in (... hinein), nach, gegen"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 59,
+      "col_1": "ante + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "vor"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 60,
+      "col_1": "ecce!",
+      "col_2": "",
+      "col_3": "schau! schaut! sieh da! seht da!"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 61,
+      "col_1": "itaque",
+      "col_2": "(Adv.)",
+      "col_3": "deshalb"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 62,
+      "col_1": "tum",
+      "col_2": "(Adv.)",
+      "col_3": "da, dann, damals"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 63,
+      "col_1": "bene",
+      "col_2": "(Adv.)",
+      "col_3": "gut"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 64,
+      "col_1": "iterum",
+      "col_2": "(Adv.)",
+      "col_3": "wieder(um), zum zweiten Mal"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 65,
+      "col_1": "subito",
+      "col_2": "(Adv.)",
+      "col_3": "plötzlich"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 66,
+      "col_1": "statim",
+      "col_2": "(Adv.)",
+      "col_3": "sofort, auf der Stelle"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 67,
+      "col_1": "iam",
+      "col_2": "(Adv.)",
+      "col_3": "schon, bereits, nun"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 68,
+      "col_1": "diu",
+      "col_2": "(Adv.)",
+      "col_3": "lange (Zeit)"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 69,
+      "col_1": "quid?",
+      "col_2": "(Fragewort)",
+      "col_3": "was?"
+    },
+    {
+      "lesson": "L2",
+      "source_file": "Latin_L2.png",
+      "sort_order": 70,
+      "col_1": "nos",
+      "col_2": "(Pron. Akk.)",
+      "col_3": "uns"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 71,
+      "col_1": "thermae",
+      "col_2": "thermas f.Pl.",
+      "col_3": "die Thermen, die Badeanlage"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 72,
+      "col_1": "audacia",
+      "col_2": "f.",
+      "col_3": "die Frechheit, die Kühnheit"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 73,
+      "col_1": "verbum",
+      "col_2": "n.",
+      "col_3": "das Wort, die Äusserung"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 74,
+      "col_1": "consilium",
+      "col_2": "n.",
+      "col_3": "die Beratung, der Beschluss, der Plan, der Rat"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 75,
+      "col_1": "intrare",
+      "col_2": "intro",
+      "col_3": "eintreten, betreten"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 76,
+      "col_1": "parare",
+      "col_2": "paro",
+      "col_3": "(vor)bereiten, vorhaben"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 77,
+      "col_1": "laborare",
+      "col_2": "laboro",
+      "col_3": "arbeiten, sich anstrengen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 78,
+      "col_1": "curare",
+      "col_2": "curo + Akk.",
+      "col_3": "sorgen für, sich kümmern um, pflegen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 79,
+      "col_1": "necare",
+      "col_2": "neco",
+      "col_3": "töten"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 80,
+      "col_1": "salutare",
+      "col_2": "saluto",
+      "col_3": "grüssen, begrüssen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 81,
+      "col_1": "portare",
+      "col_2": "porto",
+      "col_3": "tragen, bringen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 82,
+      "col_1": "servare",
+      "col_2": "servo",
+      "col_3": "retten, bewahren"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 83,
+      "col_1": "laudare",
+      "col_2": "laudo",
+      "col_3": "loben"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 84,
+      "col_1": "sedere",
+      "col_2": "sedeo",
+      "col_3": "sitzen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 85,
+      "col_1": "parere",
+      "col_2": "pareo",
+      "col_3": "gehorchen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 86,
+      "col_1": "monere",
+      "col_2": "moneo",
+      "col_3": "mahnen, ermahnen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 87,
+      "col_1": "audere",
+      "col_2": "audeo",
+      "col_3": "wagen, sich trauen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 88,
+      "col_1": "habere",
+      "col_2": "habeo",
+      "col_3": "haben, halten"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 89,
+      "col_1": "scire",
+      "col_2": "scio",
+      "col_3": "wissen, kennen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 90,
+      "col_1": "velle",
+      "col_2": "volo",
+      "col_3": "wollen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 91,
+      "col_1": "salve! / salvete!",
+      "col_2": "",
+      "col_3": "sei gegrüsst! / seid gegrüsst!"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 92,
+      "col_1": "apud + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "bei"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 93,
+      "col_1": "propter + Akk.",
+      "col_2": "(Präposition)",
+      "col_3": "wegen"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 94,
+      "col_1": "quin?",
+      "col_2": "(Fragewort)",
+      "col_3": "warum nicht?"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 95,
+      "col_1": "quem|ad|modum?",
+      "col_2": "(Fragewort)",
+      "col_3": "wie? auf welche Weise?"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 96,
+      "col_1": "io!",
+      "col_2": "(Ausruf)",
+      "col_3": "hurra!, ha!, ach!"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 97,
+      "col_1": "certe",
+      "col_2": "(Adv.)",
+      "col_3": "gewiss, sicherlich"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 98,
+      "col_1": "recte",
+      "col_2": "(Adv.)",
+      "col_3": "richtig, zu Recht"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 99,
+      "col_1": "aliter",
+      "col_2": "(Adv.)",
+      "col_3": "anders, sonst"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 100,
+      "col_1": "paulo",
+      "col_2": "(Adv.)",
+      "col_3": "(um) ein wenig"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 101,
+      "col_1": "post",
+      "col_2": "(Adv.)",
+      "col_3": "dann, später"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 102,
+      "col_1": "paulo post",
+      "col_2": "(Adv.)",
+      "col_3": "wenig später, kurz darauf"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 103,
+      "col_1": "non iam",
+      "col_2": "(Adv.)",
+      "col_3": "nicht mehr"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 104,
+      "col_1": "tamen",
+      "col_2": "(Konjunktion)",
+      "col_3": "dennoch, trotzdem"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-1.png",
+      "sort_order": 105,
+      "col_1": "autem",
+      "col_2": "(Konjunktion) nachgestellt",
+      "col_3": "aber, andererseits (Der Senator aber ...)"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-2.png",
+      "sort_order": 106,
+      "col_1": "ego",
+      "col_2": "Pronomen Nom. Sg., betont",
+      "col_3": "ich"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-2.png",
+      "sort_order": 107,
+      "col_1": "tu",
+      "col_2": "Pronomen Nom. Sg., betont",
+      "col_3": "du"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-2.png",
+      "sort_order": 108,
+      "col_1": "me",
+      "col_2": "Pronomen Akk. Sg.",
+      "col_3": "mich"
+    },
+    {
+      "lesson": "L3",
+      "source_file": "Latin_L3-2.png",
+      "sort_order": 109,
+      "col_1": "te",
+      "col_2": "Pronomen Akk. Sg.",
+      "col_3": "dich"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 110,
+      "col_1": "turba",
+      "col_2": "f.",
+      "col_3": "die Menschenmenge, der Lärm"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 111,
+      "col_1": "porta",
+      "col_2": "f.",
+      "col_3": "das Tor, die Tür"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 112,
+      "col_1": "iniuria",
+      "col_2": "f.",
+      "col_3": "das Unrecht, die Ungerechtigkeit"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 113,
+      "col_1": "fuga",
+      "col_2": "f.",
+      "col_3": "die Flucht"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 114,
+      "col_1": "ludus",
+      "col_2": "m.",
+      "col_3": "das Spiel, die Schule, Pl.: die Wettkämpfe, Spiele"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 115,
+      "col_1": "gladius",
+      "col_2": "m.",
+      "col_3": "das Schwert"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 116,
+      "col_1": "sceleratus",
+      "col_2": "m.",
+      "col_3": "der Verbrecher"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 117,
+      "col_1": "gaudium",
+      "col_2": "n.",
+      "col_3": "die Freude"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 118,
+      "col_1": "auxilium",
+      "col_2": "n.",
+      "col_3": "die Hilfe"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 119,
+      "col_1": "timor",
+      "col_2": "timorem m.",
+      "col_3": "die Angst, die Furcht"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 120,
+      "col_1": "pugnare",
+      "col_2": "pugno",
+      "col_3": "kämpfen"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 121,
+      "col_1": "temptare",
+      "col_2": "tempto",
+      "col_3": "angreifen, versuchen, prüfen"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 122,
+      "col_1": "movere",
+      "col_2": "moveo",
+      "col_3": "bewegen, beeindrucken"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 123,
+      "col_1": "gaudere (+ Abl.)",
+      "col_2": "gaudeo",
+      "col_3": "sich freuen (über etw.)"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 124,
+      "col_1": "continere",
+      "col_2": "contineo",
+      "col_3": "festhalten, zurückhalten"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 125,
+      "col_1": "manere",
+      "col_2": "maneo",
+      "col_3": "bleiben"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 126,
+      "col_1": "de + Abl.",
+      "col_2": "(Präposition)",
+      "col_3": "von (... her), von (... herab); über"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 127,
+      "col_1": "sine + Abl.",
+      "col_2": "(Präposition)",
+      "col_3": "ohne"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 128,
+      "col_1": "in + Abl.",
+      "col_2": "(Präposition)",
+      "col_3": "in, an, auf"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 129,
+      "col_1": "cum + Abl.",
+      "col_2": "(Präposition)",
+      "col_3": "(zusammen) mit"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 130,
+      "col_1": "e, ex + Abl.",
+      "col_2": "(Präposition)",
+      "col_3": "aus (... heraus)"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 131,
+      "col_1": "quod",
+      "col_2": "(Subjunktion)",
+      "col_3": "dass, weil"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 132,
+      "col_1": "dum",
+      "col_2": "(Subjunktion)",
+      "col_3": "während, solange"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 133,
+      "col_1": "-que",
+      "col_2": "angehängt",
+      "col_3": "und"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 134,
+      "col_1": "tandem",
+      "col_2": "(Adv.)",
+      "col_3": "endlich, schliesslich"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 135,
+      "col_1": "simul",
+      "col_2": "(Adv.)",
+      "col_3": "gleichzeitig, zugleich"
+    },
+    {
+      "lesson": "L4",
+      "source_file": "Latin_L4.png",
+      "sort_order": 136,
+      "col_1": "adhuc",
+      "col_2": "(Adv.)",
+      "col_3": "bis jetzt, (immer) noch"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 137,
+      "col_1": "umbra",
+      "col_2": "f.",
+      "col_3": "der Schatten"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 138,
+      "col_1": "dextera/dextra",
+      "col_2": "f.",
+      "col_3": "die rechte Hand, die Rechte"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 139,
+      "col_1": "oculus",
+      "col_2": "m.",
+      "col_3": "das Auge"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 140,
+      "col_1": "amor",
+      "col_2": "amorem m.",
+      "col_3": "die Liebe"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 141,
+      "col_1": "uxor",
+      "col_2": "uxorem f.",
+      "col_3": "die Ehefrau, die Gattin"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 142,
+      "col_1": "lux",
+      "col_2": "lucem f.",
+      "col_3": "das Licht, das Tageslicht"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 143,
+      "col_1": "salus",
+      "col_2": "salutem f.",
+      "col_3": "die Gesundheit, die Rettung, das Glück, der Gruss"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 144,
+      "col_1": "timere (+ Akk.)",
+      "col_2": "timeo",
+      "col_3": "(sich) fürchten, Angst haben (vor)"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 145,
+      "col_1": "respondere",
+      "col_2": "respondeo",
+      "col_3": "antworten"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 146,
+      "col_1": "remanere",
+      "col_2": "remaneo",
+      "col_3": "(zurück)bleiben"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 147,
+      "col_1": "non debere",
+      "col_2": "non debeo",
+      "col_3": "(nicht müssen:) nicht dürfen (vgl. Voci 1)"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 148,
+      "col_1": "relinquere",
+      "col_2": "relinquo",
+      "col_3": "verlassen, zurücklassen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 149,
+      "col_1": "vertere",
+      "col_2": "verto",
+      "col_3": "drehen, wenden"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 150,
+      "col_1": "petere",
+      "col_2": "peto",
+      "col_3": "(erstreben:) aufsuchen, angreifen, eilen, verlangen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 151,
+      "col_1": "dicere",
+      "col_2": "dico",
+      "col_3": "sagen, sprechen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 152,
+      "col_1": "ducere",
+      "col_2": "duco",
+      "col_3": "führen, ziehen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 153,
+      "col_1": "cedere",
+      "col_2": "cedo",
+      "col_3": "gehen, zurückweichen, nachgeben"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 154,
+      "col_1": "accedere",
+      "col_2": "accedo",
+      "col_3": "herbeikommen, hingehen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 155,
+      "col_1": "contendere",
+      "col_2": "contendo",
+      "col_3": "eilen, sich anstrengen, kämpfen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 156,
+      "col_1": "ostendere",
+      "col_2": "ostendo",
+      "col_3": "zeigen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 157,
+      "col_1": "tollere",
+      "col_2": "tollo",
+      "col_3": "aufheben, in die Höhe heben, wegnehmen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 158,
+      "col_1": "tendere",
+      "col_2": "tendo",
+      "col_3": "ausstrecken, sich anstrengen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 159,
+      "col_1": "velle",
+      "col_2": "volo",
+      "col_3": "wollen (vgl. Voci 3)"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 160,
+      "col_1": "nolle",
+      "col_2": "nolo",
+      "col_3": "nicht wollen"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 161,
+      "col_1": "post +(Akk.)",
+      "col_2": "(Präposition)",
+      "col_3": "hinter, nach"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 162,
+      "col_1": "nam",
+      "col_2": "(Konjunktion)",
+      "col_3": "denn, nämlich"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 163,
+      "col_1": "quoque",
+      "col_2": "(Konjunktion, nachgestellt)",
+      "col_3": "auch"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 164,
+      "col_1": "quoniam",
+      "col_2": "(Subjunktion)",
+      "col_3": "da ja, weil ja"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 165,
+      "col_1": "nonne?",
+      "col_2": "(Fragewort)",
+      "col_3": "(etwa) nicht?"
+    },
+    {
+      "lesson": "L5",
+      "source_file": "Latin_L5.png",
+      "sort_order": 166,
+      "col_1": "tecum",
+      "col_2": "(< cum te)",
+      "col_3": "mit dir"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 167,
+      "col_1": "filia",
+      "col_2": "f.",
+      "col_3": "die Tochter"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 168,
+      "col_1": "puella",
+      "col_2": "f.",
+      "col_3": "das Mädchen"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 169,
+      "col_1": "cura",
+      "col_2": "f.",
+      "col_3": "die Sorge, die Pflege"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 170,
+      "col_1": "aura",
+      "col_2": "f.",
+      "col_3": "die Luft"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 171,
+      "col_1": "villa",
+      "col_2": "f.",
+      "col_3": "das Landhaus"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 172,
+      "col_1": "insula",
+      "col_2": "f.",
+      "col_3": "die Insel, der Wohnblock"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 173,
+      "col_1": "copia",
+      "col_2": "f.",
+      "col_3": "die Menge, der Vorrat"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 174,
+      "col_1": "aqua",
+      "col_2": "f.",
+      "col_3": "das Wasser"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 175,
+      "col_1": "filius",
+      "col_2": "m.",
+      "col_3": "der Sohn"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 176,
+      "col_1": "deus",
+      "col_2": "m.",
+      "col_3": "der Gott, die Gottheit"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 177,
+      "col_1": "puer",
+      "col_2": "m.",
+      "col_3": "der Junge, der Knabe"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 178,
+      "col_1": "ager",
+      "col_2": "m.",
+      "col_3": "der Acker, das Feld, das Gebiet"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 179,
+      "col_1": "vir",
+      "col_2": "m.",
+      "col_3": "der Mann"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 180,
+      "col_1": "liberi",
+      "col_2": "m. Pl.",
+      "col_3": "die Kinder"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 181,
+      "col_1": "templum",
+      "col_2": "n.",
+      "col_3": "der Tempel"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 182,
+      "col_1": "pater",
+      "col_2": "patris m.",
+      "col_3": "der Vater"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 183,
+      "col_1": "parens",
+      "col_2": "parentis m./f.",
+      "col_3": "der Vater / die Mutter"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 184,
+      "col_1": "parentes",
+      "col_2": "parentum m. Pl.",
+      "col_3": "die Eltern"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 185,
+      "col_1": "adulescens",
+      "col_2": "adulescentis m.",
+      "col_3": "der junge Mann"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 186,
+      "col_1": "sol",
+      "col_2": "solis m.",
+      "col_3": "die Sonne"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 187,
+      "col_1": "pars",
+      "col_2": "partis f. Gen. Pl. -ium",
+      "col_3": "der Teil, die Seite, die Richtung"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 188,
+      "col_1": "delectare",
+      "col_2": "delecto",
+      "col_3": "erfreuen, Freude machen"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 189,
+      "col_1": "probare",
+      "col_2": "probo",
+      "col_3": "prüfen, für gut befinden"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 190,
+      "col_1": "dubitare",
+      "col_2": "dubito (+ Inf.)",
+      "col_3": "zögern, zweifeln"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 191,
+      "col_1": "impellere",
+      "col_2": "impello",
+      "col_3": "antreiben, veranlassen"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 192,
+      "col_1": "cognoscere",
+      "col_2": "cognosco",
+      "col_3": "erkennen, kennenlernen"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 193,
+      "col_1": "attingere",
+      "col_2": "attingo",
+      "col_3": "berühren"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 194,
+      "col_1": "numquam",
+      "col_2": "(Adverb)",
+      "col_3": "niemals, nie"
+    },
+    {
+      "lesson": "L6",
+      "source_file": "Latin_L6.png",
+      "sort_order": 195,
+      "col_1": "denique",
+      "col_2": "(Adverb)",
+      "col_3": "schliesslich, zuletzt"
+    }
+  ]
+}

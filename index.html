@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Latinum — Vocabulary Trainer</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="favicon.png" />
+    <meta name="theme-color" content="#1e3a8a" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <style>
+        :root {
+            --bg: #f3f5fa;
+            --surface: #ffffff;
+            --text: #161e2e;
+            --muted: #5b677e;
+            --accent: #1e3a8a;
+            --accent-soft: #e8efff;
+            --success: #16a34a;
+            --danger: #dc2626;
+            --border: #dfe6f2;
+            --shadow: 0 10px 26px rgba(22, 30, 46, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding:
+                max(0.85rem, env(safe-area-inset-top)) max(0.85rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(0.85rem, env(safe-area-inset-left));
+        }
+
+        .app {
+            width: 100%;
+            max-width: 600px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .top-bar {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 0.9rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--muted);
+        }
+
+        select {
+            width: 100%;
+            min-height: 44px;
+            padding: 0.55rem 0.75rem;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--text);
+            font-size: 1rem;
+            cursor: pointer;
+            touch-action: manipulation;
+        }
+
+        select:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        .score-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding-top: 0.55rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .score-value {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1.1;
+        }
+
+        .score-sub {
+            font-size: 0.85rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .toggle-btn {
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            border-radius: 999px;
+            padding: 0.38rem 0.75rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            touch-action: manipulation;
+            white-space: nowrap;
+        }
+
+        .toggle-btn.active {
+            background: var(--accent-soft);
+            border-color: #b7cbff;
+            color: var(--accent);
+        }
+
+        .scene {
+            perspective: 1100px;
+            flex: 1;
+            min-height: 280px;
+            display: flex;
+        }
+
+        .card {
+            width: 100%;
+            min-height: 280px;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+            cursor: pointer;
+            touch-action: manipulation;
+        }
+
+        .card.is-flipped {
+            transform: rotateY(180deg);
+        }
+
+        .card.disabled {
+            cursor: default;
+        }
+
+        .face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            gap: 0.75rem;
+        }
+
+        .face-back {
+            transform: rotateY(180deg);
+        }
+
+        .meta-row {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            color: var(--muted);
+        }
+
+        #frontLessonLabel {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            text-align: left;
+        }
+
+        .badge {
+            flex-shrink: 0;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.75rem;
+            background: var(--accent-soft);
+            color: var(--accent);
+        }
+
+        .badge.mastered {
+            background: #dcfce7;
+            color: var(--success);
+        }
+
+        .card-center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.45rem;
+            width: 100%;
+        }
+
+        .word-main {
+            font-size: clamp(1.4rem, 6.2vw, 2rem);
+            font-weight: 700;
+            line-height: 1.25;
+            max-width: 100%;
+            overflow-wrap: anywhere;
+            padding: 0 0.25rem;
+        }
+
+        .word-sub {
+            font-size: clamp(0.95rem, 4vw, 1.15rem);
+            font-weight: 500;
+            color: var(--muted);
+            overflow-wrap: anywhere;
+            min-height: 1.35rem;
+        }
+
+        .word-sub.hidden-hint {
+            visibility: hidden;
+        }
+
+        .hint {
+            font-size: 0.82rem;
+            color: var(--muted);
+        }
+
+        .actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+            width: 100%;
+        }
+
+        button.choice {
+            min-height: 52px;
+            padding: 0.8rem 0.75rem;
+            border: none;
+            border-radius: 14px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #fff;
+            cursor: pointer;
+            touch-action: manipulation;
+            transition: transform 0.1s ease, opacity 0.15s ease;
+        }
+
+        button.choice:active {
+            transform: scale(0.97);
+        }
+
+        button.choice:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+        .btn-wrong {
+            background: var(--danger);
+        }
+
+        .btn-right {
+            background: var(--success);
+        }
+
+        .status {
+            font-size: 0.82rem;
+            color: var(--muted);
+            text-align: center;
+            min-height: 1.15rem;
+        }
+
+        @media (min-width: 520px) {
+            body {
+                padding: 1.75rem 1rem;
+            }
+
+            .app {
+                gap: 1.15rem;
+            }
+
+            .top-bar {
+                padding: 1.15rem;
+            }
+
+            .scene,
+            .card {
+                min-height: 300px;
+            }
+
+            .face {
+                padding: 1.75rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app">
+        <div class="top-bar">
+            <div class="field">
+                <label for="lessonSelect">Lesson</label>
+                <select id="lessonSelect" disabled>
+                    <option value="">Loading lessons...</option>
+                </select>
+            </div>
+            <div class="score-row">
+                <div>
+                    <div class="score-value" id="masteryScore">—%</div>
+                    <div class="score-sub" id="masteryDetail">0 / 0 mastered</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scene">
+            <div class="card disabled" id="flashcard" role="button" tabindex="0" aria-label="Latin flashcard">
+                <div class="face face-front">
+                    <div class="meta-row">
+                        <span id="frontLessonLabel">Latin</span>
+                        <span class="badge" id="frontStreakBadge">Streak: 0/3</span>
+                    </div>
+                    <div class="card-center">
+                        <div class="word-main" id="frontWord">Choose a lesson</div>
+                        <div class="word-sub" id="frontForms"></div>
+                    </div>
+                    <div class="hint">Tap card to reveal German meaning</div>
+                </div>
+
+                <div class="face face-back">
+                    <div class="meta-row">
+                        <span>German</span>
+                        <span class="badge" id="backStreakBadge">Streak: 0/3</span>
+                    </div>
+                    <div class="card-center">
+                        <div class="word-main" id="backWord">—</div>
+                        <div class="word-sub" id="backForms"></div>
+                    </div>
+                    <div class="actions" onclick="event.stopPropagation()">
+                        <button class="choice btn-wrong" id="btnDidntKnow" type="button" disabled>Didn't know</button>
+                        <button class="choice btn-right" id="btnKnewIt" type="button" disabled>Knew it!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="status" id="statusMsg"></div>
+    </div>
+
+    <script>
+        const SUPABASE_URL = "https://wbkpvtjkpsfzbzyiqggf.supabase.co";
+        const SUPABASE_ANON_KEY = "sb_publishable_dml9ZbgcBwJsTIqj8NiBdQ_rX47QXza";
+
+        const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        const lessonSelect = document.getElementById("lessonSelect");
+        const masteryScoreEl = document.getElementById("masteryScore");
+        const masteryDetailEl = document.getElementById("masteryDetail");
+        const flashcardEl = document.getElementById("flashcard");
+        const frontLessonLabel = document.getElementById("frontLessonLabel");
+        const frontStreakBadge = document.getElementById("frontStreakBadge");
+        const backStreakBadge = document.getElementById("backStreakBadge");
+        const frontWordEl = document.getElementById("frontWord");
+        const frontFormsEl = document.getElementById("frontForms");
+        const backWordEl = document.getElementById("backWord");
+        const backFormsEl = document.getElementById("backForms");
+        const btnKnewIt = document.getElementById("btnKnewIt");
+        const btnDidntKnow = document.getElementById("btnDidntKnow");
+        const statusMsg = document.getElementById("statusMsg");
+
+        let cards = [];
+        let currentCard = null;
+        let isFlipped = false;
+        let isSubmitting = false;
+
+        function setStatus(msg) {
+            statusMsg.textContent = msg || "";
+        }
+
+        function updateMasteryScore() {
+            const total = cards.length;
+            if (total === 0) {
+                masteryScoreEl.textContent = "—%";
+                masteryDetailEl.textContent = "0 / 0 mastered";
+                return;
+            }
+            const masteredCount = cards.filter((c) => c.is_mastered).length;
+            const pct = Math.round((masteredCount / total) * 100);
+            masteryScoreEl.textContent = `${pct}%`;
+            masteryDetailEl.textContent = `${masteredCount} / ${total} mastered`;
+        }
+
+        function pickWeightedCard() {
+            if (cards.length === 0) return null;
+
+            const unmastered = cards.filter((c) => !c.is_mastered);
+            const mastered = cards.filter((c) => c.is_mastered);
+
+            let pool;
+            if (unmastered.length > 0 && mastered.length > 0) {
+                pool = Math.random() < 0.8 ? unmastered : mastered;
+            } else {
+                pool = unmastered.length > 0 ? unmastered : mastered;
+            }
+
+            const candidates =
+                pool.length > 1 && currentCard
+                    ? pool.filter((c) => c.word_id !== currentCard.word_id)
+                    : pool;
+
+            const idx = Math.floor(Math.random() * candidates.length);
+            return candidates[idx];
+        }
+
+        function renderStreakBadge(el, card) {
+            const shownStreak = Math.min(card.streak, 3);
+            el.textContent = card.is_mastered ? `Mastered (${card.streak}🔥)` : `Streak: ${shownStreak}/3`;
+            el.className = card.is_mastered ? "badge mastered" : "badge";
+        }
+
+        function showNextCard() {
+            isFlipped = false;
+            flashcardEl.classList.remove("is-flipped");
+
+            currentCard = pickWeightedCard();
+            if (!currentCard) {
+                flashcardEl.classList.add("disabled");
+                frontWordEl.textContent = "No words found in this lesson";
+                frontFormsEl.textContent = "";
+                backWordEl.textContent = "—";
+                backFormsEl.textContent = "";
+                btnKnewIt.disabled = true;
+                btnDidntKnow.disabled = true;
+                return;
+            }
+
+            const col1 = currentCard.col_1 || "";
+            const col2 = currentCard.col_2 || "";
+            const col3 = currentCard.col_3 || "";
+
+            flashcardEl.classList.remove("disabled");
+            frontLessonLabel.textContent = currentCard.lesson_title || "Latin";
+            frontWordEl.textContent = col1 || "—";
+            frontFormsEl.textContent = shouldHideCol2(col2) ? "" : col2;
+            backWordEl.textContent = col3 || "—";
+            backFormsEl.textContent = col1 && col2 ? `${col1} • ${col2}` : col1;
+
+            renderStreakBadge(frontStreakBadge, currentCard);
+            renderStreakBadge(backStreakBadge, currentCard);
+
+            btnKnewIt.disabled = false;
+            btnDidntKnow.disabled = false;
+        }
+
+        function flipCard() {
+            if (!currentCard || flashcardEl.classList.contains("disabled")) return;
+            isFlipped = !isFlipped;
+            flashcardEl.classList.toggle("is-flipped", isFlipped);
+        }
+
+        function shouldHideCol2(col2) {
+            const text = (col2 || "").trim();
+            if (!text) return true;
+
+            // Hide if col_2 contains standalone "m.", "f.", "n." OR text in round brackets "(...)"
+            const hasGender = /\b[mfn]\./i.test(text);
+            const hasParens = /\([^)]*\)/.test(text);
+            return hasGender || hasParens;
+        }
+
+        flashcardEl.addEventListener("click", flipCard);
+        flashcardEl.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                flipCard();
+            }
+        });
+
+        async function loadLessons() {
+            setStatus("Loading lessons...");
+            lessonSelect.innerHTML = `<option value="">Loading lessons...</option>`;
+            lessonSelect.disabled = true;
+
+            const { data, error } = await db
+                .from("latinum_lessons")
+                .select("id, title")
+                .order("sort_order", { ascending: true });
+
+            if (error) {
+                setStatus(`Error loading lessons: ${error.message}`);
+                return;
+            }
+
+            lessonSelect.innerHTML = `<option value="">-- Select a lesson --</option>`;
+            for (const l of data || []) {
+                const opt = document.createElement("option");
+                opt.value = l.id;
+                opt.textContent = l.title;
+                lessonSelect.appendChild(opt);
+            }
+            lessonSelect.disabled = false;
+            setStatus("");
+        }
+
+        async function loadCards(lessonId) {
+            cards = [];
+            currentCard = null;
+            updateMasteryScore();
+
+            if (!lessonId) {
+                flashcardEl.classList.add("disabled");
+                frontWordEl.textContent = "Choose a lesson";
+                frontFormsEl.textContent = "";
+                return;
+            }
+
+            setStatus("Loading vocabulary...");
+            const { data, error } = await db
+                .from("latinum_v_study_cards")
+                .select("*")
+                .eq("lesson_id", lessonId)
+                .order("sort_order", { ascending: true });
+
+            if (error) {
+                setStatus(`Error loading words: ${error.message}`);
+                return;
+            }
+
+            cards = data || [];
+            updateMasteryScore();
+            showNextCard();
+            setStatus(`${cards.length} words in lesson`);
+        }
+
+        async function handleAnswer(knewIt) {
+            if (!currentCard || isSubmitting) return;
+            isSubmitting = true;
+            btnKnewIt.disabled = true;
+            btnDidntKnow.disabled = true;
+
+            const newStreak = knewIt ? currentCard.streak + 1 : 0;
+            const newMastered = newStreak >= 3;
+
+            currentCard.streak = newStreak;
+            currentCard.is_mastered = newMastered;
+            updateMasteryScore();
+
+            if (knewIt && typeof confetti === "function") {
+                confetti({
+                    particleCount: 65,
+                    spread: 70,
+                    origin: { y: 0.65 }
+                });
+            }
+
+            const { error } = await db
+                .from("latinum_word_progress")
+                .upsert(
+                    {
+                        word_id: currentCard.word_id,
+                        streak: newStreak,
+                        last_reviewed_at: new Date().toISOString()
+                    },
+                    { onConflict: "word_id" }
+                );
+
+            if (error) {
+                setStatus(`Could not save progress: ${error.message}`);
+            }
+
+            isSubmitting = false;
+            showNextCard();
+        }
+
+        btnKnewIt.addEventListener("click", () => handleAnswer(true));
+        btnDidntKnow.addEventListener("click", () => handleAnswer(false));
+
+        lessonSelect.addEventListener("change", (e) => loadCards(e.target.value));
+
+        loadLessons();
+    </script>
+</body>
+
+</html>
