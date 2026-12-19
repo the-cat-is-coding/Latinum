@@ -10,7 +10,6 @@
     <link rel="apple-touch-icon" sizes="192x192" href="favicon.png" />
     <meta name="theme-color" content="#1e3a8a" />
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <style>
         :root {
             --bg: #f3f5fa;
@@ -285,6 +284,60 @@
             background: var(--success);
         }
 
+        @keyframes card-success {
+            0% {
+                box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55), var(--shadow);
+                border-color: var(--success);
+            }
+
+            45% {
+                box-shadow: 0 0 0 18px rgba(22, 163, 74, 0.16), var(--shadow);
+                border-color: var(--success);
+            }
+
+            100% {
+                box-shadow: 0 0 0 26px rgba(22, 163, 74, 0), var(--shadow);
+                border-color: var(--border);
+            }
+        }
+
+        .card.pulse-success .face {
+            animation: card-success 1.2s ease-out;
+        }
+
+        .float-feedback {
+            position: fixed;
+            left: 50%;
+            top: 48%;
+            transform: translate(-50%, 0);
+            background: var(--success);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            pointer-events: none;
+            z-index: 50;
+            animation: float-up 0.75s ease-out forwards;
+        }
+
+        @keyframes float-up {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, 8px) scale(0.95);
+            }
+
+            20% {
+                opacity: 1;
+                transform: translate(-50%, 0) scale(1);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -44px) scale(1.03);
+            }
+        }
+
         .status {
             font-size: 0.82rem;
             color: var(--muted);
@@ -437,6 +490,18 @@
             el.className = card.is_mastered ? "badge mastered" : "badge";
         }
 
+        function celebrateAnswer(streak, mastered) {
+            flashcardEl.classList.remove("pulse-success");
+            void flashcardEl.offsetWidth; // restart animation
+            flashcardEl.classList.add("pulse-success");
+
+            const toast = document.createElement("div");
+            toast.className = "float-feedback";
+            toast.textContent = mastered ? "Mastered! 🌿" : `Streak ${Math.min(streak, 3)}/3`;
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 800);
+        }
+
         function showNextCard() {
             isFlipped = false;
             flashcardEl.classList.remove("is-flipped");
@@ -564,13 +629,11 @@
             currentCard.is_mastered = newMastered;
             updateMasteryScore();
 
-            if (knewIt && typeof confetti === "function") {
-                confetti({
-                    particleCount: 65,
-                    spread: 70,
-                    origin: { y: 0.65 }
-                });
+            if (knewIt) {
+                celebrateAnswer(newStreak, newMastered);
+                await new Promise((r) => setTimeout(r, 400));
             }
+
 
             const { error } = await db
                 .from("latinum_word_progress")
