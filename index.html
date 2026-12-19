@@ -331,40 +331,39 @@
                 <div class="score-sub" id="masteryDetail">0 / 0 mastered</div>
             </div>
         </div>
-    </div>
 
-    <div class="scene">
-        <div class="card disabled" id="flashcard" role="button" tabindex="0" aria-label="Latin flashcard">
-            <div class="face face-front">
-                <div class="meta-row">
-                    <span id="frontLessonLabel">Latin</span>
-                    <span class="badge" id="frontStreakBadge">Streak: 0/3</span>
+        <div class="scene">
+            <div class="card disabled" id="flashcard" role="button" tabindex="0" aria-label="Latin flashcard">
+                <div class="face face-front">
+                    <div class="meta-row">
+                        <span id="frontLessonLabel">Latin</span>
+                        <span class="badge" id="frontStreakBadge">Streak: 0/3</span>
+                    </div>
+                    <div class="card-center">
+                        <div class="word-main" id="frontWord">Choose a lesson</div>
+                        <div class="word-sub" id="frontForms"></div>
+                    </div>
+                    <div class="hint">Tap card to reveal German meaning</div>
                 </div>
-                <div class="card-center">
-                    <div class="word-main" id="frontWord">Choose a lesson</div>
-                    <div class="word-sub" id="frontForms"></div>
-                </div>
-                <div class="hint">Tap card to reveal German meaning</div>
-            </div>
 
-            <div class="face face-back">
-                <div class="meta-row">
-                    <span>German</span>
-                    <span class="badge" id="backStreakBadge">Streak: 0/3</span>
-                </div>
-                <div class="card-center">
-                    <div class="word-main" id="backWord">—</div>
-                    <div class="word-sub" id="backForms"></div>
-                </div>
-                <div class="actions" onclick="event.stopPropagation()">
-                    <button class="choice btn-wrong" id="btnDidntKnow" type="button" disabled>Didn't know</button>
-                    <button class="choice btn-right" id="btnKnewIt" type="button" disabled>Knew it!</button>
+                <div class="face face-back">
+                    <div class="meta-row">
+                        <span>German</span>
+                        <span class="badge" id="backStreakBadge">Streak: 0/3</span>
+                    </div>
+                    <div class="card-center">
+                        <div class="word-main" id="backWord">—</div>
+                        <div class="word-sub" id="backForms"></div>
+                    </div>
+                    <div class="actions" onclick="event.stopPropagation()">
+                        <button class="choice btn-wrong" id="btnDidntKnow" type="button" disabled>Didn't know</button>
+                        <button class="choice btn-right" id="btnKnewIt" type="button" disabled>Knew it!</button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <div class="status" id="statusMsg"></div>
+        <div class="status" id="statusMsg"></div>
     </div>
 
     <script>
