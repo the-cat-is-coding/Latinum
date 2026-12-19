@@ -1,6 +1,6 @@
 {
-    "name": "English Vocabulary Trainer",
-    "short_name": "English Voci",
+    "name": "Latin Vocabulary Trainer",
+    "short_name": "Latinum",
     "start_url": "./",
     "scope": "./",
     "display": "standalone",
