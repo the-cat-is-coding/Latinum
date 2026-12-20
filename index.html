@@ -115,26 +115,8 @@
             font-weight: 500;
         }
 
-        .toggle-btn {
-            border: 1px solid var(--border);
-            background: var(--bg);
-            color: var(--text);
-            border-radius: 999px;
-            padding: 0.38rem 0.75rem;
-            font-size: 0.78rem;
-            font-weight: 600;
-            cursor: pointer;
-            touch-action: manipulation;
-            white-space: nowrap;
-        }
-
-        .toggle-btn.active {
-            background: var(--accent-soft);
-            border-color: #b7cbff;
-            color: var(--accent);
-        }
-
         .scene {
+            position: relative;
             perspective: 1100px;
             flex: 1;
             min-height: 280px;
@@ -198,19 +180,67 @@
             text-align: left;
         }
 
-        .badge {
+        .streak-meter {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
             flex-shrink: 0;
-            padding: 0.25rem 0.65rem;
-            border-radius: 999px;
-            font-weight: 700;
-            font-size: 0.75rem;
-            background: var(--accent-soft);
-            color: var(--accent);
         }
 
-        .badge.mastered {
-            background: #dcfce7;
+        .streak-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1.5px dashed #b8c4dc;
+            background: #f8faff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-shrink: 0;
+            transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .streak-circle.filled {
+            border: 1.5px solid #94a3b8;
+            background: #eef2ff;
+        }
+
+        .streak-circle.mastered-slot.filled {
+            border-color: #d97706;
+            background: #fef3c7;
+        }
+
+        .streak-circle.pop {
+            animation: leopard-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .streak-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .streak-extra {
+            font-size: 0.72rem;
+            font-weight: 800;
             color: var(--success);
+            margin-left: 0.1rem;
+        }
+
+        @keyframes leopard-pop {
+            0% {
+                transform: scale(0.65);
+            }
+
+            65% {
+                transform: scale(1.18);
+            }
+
+            100% {
+                transform: scale(1);
+            }
         }
 
         .card-center {
@@ -236,10 +266,6 @@
             color: var(--muted);
             overflow-wrap: anywhere;
             min-height: 1.35rem;
-        }
-
-        .word-sub.hidden-hint {
-            visibility: hidden;
         }
 
         .hint {
@@ -306,35 +332,98 @@
         }
 
         .float-feedback {
-            position: fixed;
+            position: absolute;
             left: 50%;
-            top: 48%;
-            transform: translate(-50%, 0);
-            background: var(--success);
-            color: #fff;
-            font-weight: 700;
-            font-size: 0.95rem;
-            padding: 0.45rem 0.9rem;
-            border-radius: 999px;
+            top: 50%;
+            width: 145px;
+            height: 145px;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            box-shadow: 0 12px 28px rgba(22, 163, 74, 0.28);
+            background: #ffffff;
             pointer-events: none;
             z-index: 50;
-            animation: float-up 0.75s ease-out forwards;
+            overflow: visible;
+            animation: kiss-pop 1.2s ease-out forwards;
         }
 
-        @keyframes float-up {
+        .float-feedback img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .flying-heart {
+            position: absolute;
+            left: 52%;
+            top: 62%;
+            font-size: 1.7rem;
+            line-height: 1;
+            color: #f43f5e;
+            text-shadow: 0 2px 8px rgba(244, 63, 94, 0.35);
+            animation: heart-fly-1 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .flying-heart.h2 {
+            font-size: 1.25rem;
+            animation: heart-fly-2 1.1s 0.12s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes kiss-pop {
             0% {
                 opacity: 0;
-                transform: translate(-50%, 8px) scale(0.95);
+                transform: translate(-50%, -50%) scale(0.6);
             }
 
-            20% {
+            18% {
                 opacity: 1;
-                transform: translate(-50%, 0) scale(1);
+                transform: translate(-50%, -50%) scale(1.04);
+            }
+
+            78% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
             }
 
             100% {
                 opacity: 0;
-                transform: translate(-50%, -44px) scale(1.03);
+                transform: translate(-50%, -50%) scale(0.95);
+            }
+        }
+
+        @keyframes heart-fly-1 {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, 0) scale(0.4) rotate(-8deg);
+            }
+
+            25% {
+                opacity: 1;
+                transform: translate(12px, -35px) scale(1.15) rotate(10deg);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translate(42px, -135px) scale(1.35) rotate(22deg);
+            }
+        }
+
+        @keyframes heart-fly-2 {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, 0) scale(0.3) rotate(6deg);
+            }
+
+            25% {
+                opacity: 1;
+                transform: translate(-18px, -28px) scale(1.0) rotate(-12deg);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translate(-44px, -120px) scale(1.2) rotate(-20deg);
             }
         }
 
@@ -390,7 +479,7 @@
                 <div class="face face-front">
                     <div class="meta-row">
                         <span id="frontLessonLabel">Latin</span>
-                        <span class="badge" id="frontStreakBadge">Streak: 0/3</span>
+                        <div class="streak-meter" id="frontStreakMeter" aria-label="Streak progress"></div>
                     </div>
                     <div class="card-center">
                         <div class="word-main" id="frontWord">Choose a lesson</div>
@@ -402,7 +491,7 @@
                 <div class="face face-back">
                     <div class="meta-row">
                         <span>German</span>
-                        <span class="badge" id="backStreakBadge">Streak: 0/3</span>
+                        <div class="streak-meter" id="backStreakMeter" aria-label="Streak progress"></div>
                     </div>
                     <div class="card-center">
                         <div class="word-main" id="backWord">—</div>
@@ -429,9 +518,10 @@
         const masteryScoreEl = document.getElementById("masteryScore");
         const masteryDetailEl = document.getElementById("masteryDetail");
         const flashcardEl = document.getElementById("flashcard");
+        const sceneEl = document.querySelector(".scene");
         const frontLessonLabel = document.getElementById("frontLessonLabel");
-        const frontStreakBadge = document.getElementById("frontStreakBadge");
-        const backStreakBadge = document.getElementById("backStreakBadge");
+        const frontStreakMeter = document.getElementById("frontStreakMeter");
+        const backStreakMeter = document.getElementById("backStreakMeter");
         const frontWordEl = document.getElementById("frontWord");
         const frontFormsEl = document.getElementById("frontForms");
         const backWordEl = document.getElementById("backWord");
@@ -484,22 +574,48 @@
             return candidates[idx];
         }
 
-        function renderStreakBadge(el, card) {
-            const shownStreak = Math.min(card.streak, 3);
-            el.textContent = card.is_mastered ? `Mastered (${card.streak}🔥)` : `Streak: ${shownStreak}/3`;
-            el.className = card.is_mastered ? "badge mastered" : "badge";
+        function renderStreakMeter(container, streak, animateIndex = -1) {
+            const filledCount = Math.min(streak || 0, 3);
+            const slots = [0, 1, 2].map((i) => {
+                const filled = i < filledCount;
+                const isCrown = i === 2;
+                const popClass = filled && i === animateIndex ? " pop" : "";
+                const classes = [
+                    "streak-circle",
+                    filled ? "filled" : "",
+                    isCrown ? "mastered-slot" : "",
+                    popClass
+                ].filter(Boolean).join(" ");
+
+                const imgTag = filled
+                    ? `<img src="${isCrown ? "snowy_crown-small.png" : "snowy-small.png"}" alt="${isCrown ? "Crowned snow leopard" : "Snow leopard"}">`
+                    : "";
+
+                return `<span class="${classes}">${imgTag}</span>`;
+            });
+
+            if (streak > 3) {
+                slots.push(`<span class="streak-extra">×${streak}</span>`);
+            }
+
+            container.innerHTML = slots.join("");
         }
 
         function celebrateAnswer(streak, mastered) {
             flashcardEl.classList.remove("pulse-success");
-            void flashcardEl.offsetWidth; // restart animation
+            void flashcardEl.offsetWidth;
             flashcardEl.classList.add("pulse-success");
 
-            const toast = document.createElement("div");
-            toast.className = "float-feedback";
-            toast.textContent = mastered ? "Mastered! 🌿" : `Streak ${Math.min(streak, 3)}/3`;
-            document.body.appendChild(toast);
-            setTimeout(() => toast.remove(), 800);
+            const overlay = document.createElement("div");
+            overlay.className = "float-feedback";
+            overlay.innerHTML = `
+                <img src="snowy_kiss.png" alt="${mastered ? "Mastered snow leopard kiss" : "Streak snow leopard kiss"}">
+                <span class="flying-heart" aria-hidden="true">♥</span>
+                <span class="flying-heart h2" aria-hidden="true">♥</span>
+            `;
+
+            sceneEl.appendChild(overlay);
+            setTimeout(() => overlay.remove(), 1250);
         }
 
         function showNextCard() {
@@ -529,8 +645,8 @@
             backWordEl.textContent = col3 || "—";
             backFormsEl.textContent = col1 && col2 ? `${col1} • ${col2}` : col1;
 
-            renderStreakBadge(frontStreakBadge, currentCard);
-            renderStreakBadge(backStreakBadge, currentCard);
+            renderStreakMeter(frontStreakMeter, currentCard.streak);
+            renderStreakMeter(backStreakMeter, currentCard.streak);
 
             btnKnewIt.disabled = false;
             btnDidntKnow.disabled = false;
@@ -546,7 +662,6 @@
             const text = (col2 || "").trim();
             if (!text) return true;
 
-            // Hide if col_2 contains standalone "m.", "f.", "n." OR text in round brackets "(...)"
             const hasGender = /\b[mfn]\./i.test(text);
             const hasParens = /\([^)]*\)/.test(text);
             return hasGender || hasParens;
@@ -630,10 +745,11 @@
             updateMasteryScore();
 
             if (knewIt) {
+                const unlockedIdx = newStreak <= 3 ? newStreak - 1 : -1;
+                renderStreakMeter(backStreakMeter, newStreak, unlockedIdx);
                 celebrateAnswer(newStreak, newMastered);
                 await new Promise((r) => setTimeout(r, 400));
             }
-
 
             const { error } = await db
                 .from("latinum_word_progress")
